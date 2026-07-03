@@ -1,0 +1,68 @@
+.nataks-banner {
+  padding: 0;
+  background: var(--bg-soft);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.nataks-banner__inner {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 0;
+  padding: 0;
+}
+
+.nataks-banner__text {
+  padding: 60px 40px 60px 24px;
+}
+.nataks-banner__text h2 {
+  font-size: clamp(26px, 3vw, 34px);
+  margin: 10px 0 16px;
+  max-width: 380px;
+}
+.nataks-banner__text p {
+  color: var(--grey);
+  line-height: 1.7;
+  max-width: 380px;
+  margin-bottom: 28px;
+}
+
+.nataks-banner__visual {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+}
+
+.nataks-banner__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.05);
+  transition: opacity 1.2s ease, transform 6s ease;
+}
+
+.nataks-banner__img.is-active {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  .nataks-banner__inner {
+    grid-template-columns: 1fr;
+  }
+  .nataks-banner__text {
+    padding: 50px 24px 30px;
+  }
+  .nataks-banner__text h2,
+  .nataks-banner__text p {
+    max-width: 100%;
+  }
+  .nataks-banner__visual {
+    height: 320px;
+  }
+}

@@ -1,0 +1,6 @@
+.section-heading { margin-bottom: 44px; }
+.section-heading--center { text-align: center; }
+.section-heading--left { text-align: left; }
+.section-heading h2 { font-size: clamp(28px, 3.4vw, 40px); color: var(--cream); position: relative; display: inline-block; padding-bottom: 16px; }
+.section-heading--center h2::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 60px; height: 2px; background: var(--gold); }
+.section-heading--left h2::after { content: ''; position: absolute; bottom: 0; left: 0; width: 60px; height: 2px; background: var(--gold); }

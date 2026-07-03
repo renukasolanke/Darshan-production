@@ -1,0 +1,162 @@
+.ventures {
+  padding: 100px 0;
+  background: var(--bg);
+}
+
+.ventures__inner {
+  text-align: center;
+}
+
+.ventures__inner .eyebrow {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.ventures__inner h2 {
+  font-size: clamp(34px, 4.2vw, 50px);
+  font-weight: 700;
+  color: var(--cream);
+  margin: 12px 0 18px;
+}
+
+.ventures__intro {
+  max-width: 620px;
+  margin: 0 auto 54px;
+  color: var(--grey);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.ventures__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 26px;
+  text-align: left;
+}
+
+.venture-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 26px;
+  background: #131315;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  text-decoration: none;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.venture-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold);
+  box-shadow: 0 24px 50px rgba(211, 162, 78, 0.18);
+}
+
+.venture-card__tag {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--grey-dim);
+}
+
+.venture-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(211, 162, 78, 0.1);
+  color: var(--gold);
+  margin-bottom: 20px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.venture-card:hover .venture-card__icon {
+  background: rgba(211, 162, 78, 0.2);
+  transform: scale(1.08);
+}
+
+.venture-card h3 {
+  color: var(--cream);
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.venture-card p {
+  color: var(--grey);
+  font-size: 15px;
+  line-height: 1.65;
+  margin: 0 0 20px;
+  flex-grow: 1;
+}
+
+.venture-card__cta {
+  color: var(--gold);
+  font-size: 15px;
+  font-weight: 600;
+  transition: text-decoration 0.2s ease;
+}
+
+.venture-card:hover .venture-card__cta {
+  text-decoration: underline;
+}
+
+/* Tablet - 2 columns */
+@media (max-width: 900px) {
+  .ventures__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+}
+
+/* Mobile - 2 columns bhi, bas sizing compact */
+@media (max-width: 600px) {
+  .ventures {
+    padding: 60px 0;
+  }
+
+  .ventures__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .venture-card {
+    padding: 18px 14px;
+    border-radius: 10px;
+  }
+
+  .venture-card__icon {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 14px;
+  }
+
+  .venture-card__tag {
+    font-size: 9px;
+    top: 14px;
+    right: 14px;
+  }
+
+  .venture-card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+
+  .venture-card p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+
+  .venture-card__cta {
+    font-size: 12px;
+  }
+}
