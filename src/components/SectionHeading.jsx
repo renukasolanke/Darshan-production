@@ -1,4 +1,4 @@
-import './sectionHeading.css';
+import './SectionHeading.css';
 
 export default function SectionHeading({ eyebrow, title, align = 'center' }) {
   return (

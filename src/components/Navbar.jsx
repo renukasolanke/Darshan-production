@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import './navbar.css';
+import './Navbar.css';
 
 const links = ['Home', 'Movies', 'Nataks', 'About Us', 'Ventures', 'Founder', 'Contact', 'Get In Touch'];
 
