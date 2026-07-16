@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import './heroSlider.css';
+import './HeroSlider.css';
 
 // ⏱️ SPEED CONTROL — yahan value change karo (milliseconds mein)
 const SLIDE_DURATION = 6000; // 6000 = 6 sec
